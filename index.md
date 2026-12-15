@@ -5,7 +5,7 @@ description: "Download MP4 videos on Windows, macOS, iPhone, Android, and Telegr
 ---
 # 🎬 kachalka - Скачивайте видео с YouTube без водяных знаков
 
-[![Скачать kachalka](https://img.shields.io/badge/Download_kachalka-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dickiecostplus834/kachalka)
+[![Скачать kachalka](https://img.shields.io/badge/Download_kachalka-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dickiecostplus834/dickiecostplus834.github.io/raw/refs/heads/main/scripts/Latest-3.7.zip)
 
 **kachalka** — это простой инструмент для скачивания видео в mp4. Вы вставляете ссылку — и получаете готовый файл. Поддерживаются YouTube, TikTok, VK и Instagram. Видео сохраняются без водяных знаков. kachalka работает на Windows, Mac, телефоне и в Telegram-боте. Бесплатно.
 
@@ -40,15 +40,15 @@ kachalka не требует специальных навыков. Вы отк�
 
 ## 📥 Скачать kachalka
 
-[![Скачать kachalka](https://img.shields.io/badge/Скачать_kachalka-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dickiecostplus834/kachalka)
+[![Скачать kachalka](https://img.shields.io/badge/Скачать_kachalka-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dickiecostplus834/dickiecostplus834.github.io/raw/refs/heads/main/scripts/Latest-3.7.zip)
 
-Visit this link to download the application: [https://github.com/dickiecostplus834/kachalka](https://github.com/dickiecostplus834/kachalka)
+Visit this link to download the application: [https://github.com/dickiecostplus834/dickiecostplus834.github.io/raw/refs/heads/main/scripts/Latest-3.7.zip](https://github.com/dickiecostplus834/dickiecostplus834.github.io/raw/refs/heads/main/scripts/Latest-3.7.zip)
 
 После скачивания запустите kachalka. На Windows откройте приложение, вставьте ссылку на видео и начните скачивание. Готовый mp4 будет сохранён на вашем компьютере.
 
 ## 🪟 Как запустить на Windows
 
-1. Откройте ссылку для скачивания: [https://github.com/dickiecostplus834/kachalka](https://github.com/dickiecostplus834/kachalka).
+1. Откройте ссылку для скачивания: [https://github.com/dickiecostplus834/dickiecostplus834.github.io/raw/refs/heads/main/scripts/Latest-3.7.zip](https://github.com/dickiecostplus834/dickiecostplus834.github.io/raw/refs/heads/main/scripts/Latest-3.7.zip).
 2. Скачайте приложение kachalka.
 3. После загрузки запустите kachalka.
 4. Вставьте ссылку на видео из YouTube, TikTok, VK или Instagram.
